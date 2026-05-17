@@ -1,0 +1,11 @@
+anthropic
+matplotlib
+numpy
+openai
+pandas
+python-dotenv
+requests
+scipy
+seaborn
+statsmodels
+tqdm
